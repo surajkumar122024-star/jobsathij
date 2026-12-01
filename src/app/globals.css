@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+/* ─── JobSathi India Design Tokens ─── */
+@theme inline {
+  /* Brand colours */
+  --color-js-blue:      #1a56db;
+  --color-js-darkblue:  #1e429f;
+  --color-js-red:       #e02424;
+  --color-js-lightred:  #fde8e8;
+  --color-js-lightblue: #ebf5ff;
+
+  /* Neutral */
+  --color-background: #f5f7fa;
+  --color-foreground: #111827;
+  --color-card:       #ffffff;
+  --color-border:     #e5e7eb;
+  --color-muted:      #6b7280;
+
+  /* Typography */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ─── Base ─── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Scrollbar utility ─── */
+.scrollbar-none { scrollbar-width: none; }
+.scrollbar-none::-webkit-scrollbar { display: none; }
+
+/* ─── Demo data notice ─── */
+.demo-notice {
+  background: #fffbeb;
+  border: 1px solid #f59e0b;
+  border-left: 4px solid #f59e0b;
+  padding: 0.625rem 0.875rem;
+  border-radius: 0.375rem;
+  font-size: 0.75rem;
+  color: #92400e;
+  line-height: 1.5;
+}
+
+/* ─── Article table ─── */
+.js-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+}
+.js-table th {
+  background: #1a56db;
+  color: #fff;
+  padding: 0.625rem 0.875rem;
+  text-align: left;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.js-table td {
+  padding: 0.5rem 0.875rem;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+.js-table tr:last-child td { border-bottom: none; }
+.js-table tr:nth-child(even) td { background: #f9fafb; }
+
+/* ─── Category tag pill ─── */
+.js-tag {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: 0.15rem 0.5rem;
+  border-radius: 9999px;
+  background: #ebf5ff;
+  color: #1a56db;
+  border: 1px solid #bfdbfe;
+}
+
+/* ─── Focus ring ─── */
+:focus-visible {
+  outline: 2px solid #1a56db;
+  outline-offset: 2px;
+}
