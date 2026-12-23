@@ -4,7 +4,10 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://jobsathiindia.in'),
+   metadataBase: new URL('https://jobsathiindia.in'),
+  verification: {
+    google: 'GGvF0UPj84iXp1cP1DJ_wHErlNISZjBJvqL34DwgOOY',
+  },
   title: {
     template: '%s | JobSathi India',
     default: 'Latest Government Jobs, Results, Admit Card & Career Updates | JobSathi India',
